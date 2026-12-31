@@ -387,6 +387,7 @@ a:hover {
 
 .post-body li {
   margin-bottom: 0.5rem;
+  text-align: left;
 }
 
 .post-body blockquote {
